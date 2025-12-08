@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Created-By: mergejars
+Main-Class: org.openqa.selenium.grid.Bootstrap
+Multi-Release: true
+
+Name: Build-Info
+Selenium-Version: 4.38.0
+Build-Revision: 6b412e825c
+Build-Time: Sat Oct 25 00:48:54 UTC 2025
+
